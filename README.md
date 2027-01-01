@@ -32,3 +32,7 @@ foamBO --config SOM.yaml
 ## Contribution is welcome!
 
 By either filling issues or opening pull requests, you can contribute to the development of this project, which I would appreciate.
+
+## License
+
+foamBO is under the [MIT license](LICENSE). The OpenFOAM case files in `examples` are under the [GNU General Public License](examples/LICENSE), version 3 or (at your option) any later version.
