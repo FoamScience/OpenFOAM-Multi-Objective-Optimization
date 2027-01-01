@@ -160,6 +160,8 @@ cython_debug/
 #.idea/
 
 *json
+!release-please-config.json
+!.release-please-manifest.json
 *csv
 **/outputs/**
 template/**
